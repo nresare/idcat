@@ -121,7 +121,7 @@ checksum = "1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0"
 [[package]]
 name = "authzoo"
 version = "0.1.7"
-source = "git+https://github.com/portswigger-cloud/authzoo?rev=0274ed6dc775e2254eee3fcb781138b9c58d2e56#0274ed6dc775e2254eee3fcb781138b9c58d2e56"
+source = "git+https://github.com/portswigger-cloud/authzoo?rev=29ceb56ebc444af8351c7b4efd166d297b6bef99#29ceb56ebc444af8351c7b4efd166d297b6bef99"
 dependencies = [
  "anyhow",
  "jsonwebtoken",
