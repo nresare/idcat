@@ -16,7 +16,7 @@ kms = ["dep:aws-sdk-kms", "dep:aws-config"]
 
 [dependencies]
 anyhow = "1.0"
-authzoo = { git = "https://github.com/portswigger-cloud/authzoo", rev = "0274ed6dc775e2254eee3fcb781138b9c58d2e56" }
+authzoo = { git = "https://github.com/portswigger-cloud/authzoo", rev = "29ceb56ebc444af8351c7b4efd166d297b6bef99" }
 async-nats = "0.50"
 # This feature configureation works around an upstream issue where old creates with vulnerabilites were brought in
 # https://github.com/smithy-lang/smithy-rs/issues/4651
